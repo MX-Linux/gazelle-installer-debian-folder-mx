@@ -1,0 +1,32 @@
+ dpkg-buildpackage -us -uc -ui -S
+dpkg-buildpackage: info: source package gazelle-installer
+dpkg-buildpackage: info: source version 26.12mx25
+dpkg-buildpackage: info: source distribution mx
+dpkg-buildpackage: info: source changed by Dolphin Oracle <dolphinoracle@gmail.com>
+ dpkg-source --before-build .
+dpkg-source: info: using options from gazelle-installer/debian/source/options: --tar-ignore --tar-ignore=.* --tar-ignore=*.autosave --tar-ignore=CMakeLists.txt.user --tar-ignore=CMakeUserPresets.json --tar-ignore=_build_ --tar-ignore=arch
+ debian/rules clean
+dh clean --buildsystem=cmake+ninja --no-automatic-dbgsym
+   debian/rules override_dh_auto_clean
+make[1]: Entering directory '/media/dataext/development/working/gazelle-installer-/gazelle-installer'
+dh_auto_clean
+make[1]: Leaving directory '/media/dataext/development/working/gazelle-installer-/gazelle-installer'
+   dh_autoreconf_clean -O--buildsystem=cmake\+ninja -O--no-automatic-dbgsym
+   dh_clean -O--buildsystem=cmake\+ninja -O--no-automatic-dbgsym
+ dpkg-source -b .
+dpkg-source: info: using options from gazelle-installer/debian/source/options: --tar-ignore --tar-ignore=.* --tar-ignore=*.autosave --tar-ignore=CMakeLists.txt.user --tar-ignore=CMakeUserPresets.json --tar-ignore=_build_ --tar-ignore=arch
+dpkg-source: info: using source format '3.0 (native)'
+dpkg-source: info: building gazelle-installer in gazelle-installer_26.12mx25.tar.xz
+dpkg-source: info: building gazelle-installer in gazelle-installer_26.12mx25.dsc
+ dpkg-genbuildinfo --build=source -O../gazelle-installer_26.12mx25_source.buildinfo
+ dpkg-genchanges --build=source -O../gazelle-installer_26.12mx25_source.changes
+dpkg-genchanges: info: including full source code in upload
+ dpkg-source --after-build .
+dpkg-source: info: using options from gazelle-installer/debian/source/options: --tar-ignore --tar-ignore=.* --tar-ignore=*.autosave --tar-ignore=CMakeLists.txt.user --tar-ignore=CMakeUserPresets.json --tar-ignore=_build_ --tar-ignore=arch
+dpkg-buildpackage: info: source-only upload: Debian-native package
+Now signing changes and any dsc files...
+ signfile dsc gazelle-installer_26.12mx25.dsc Dolphin Oracle <dolphinoracle@gmail.com>
+gpg: WARNING: unsafe permissions on homedir '/home/dolphin/.gnupg'
+gpg: skipped "Dolphin Oracle <dolphinoracle@gmail.com>": No secret key
+gpg: /tmp/debsign.vZuFmtgV/gazelle-installer_26.12mx25.dsc: clear-sign failed: No secret key
+debsign: gpg error occurred!  Aborting....

@@ -1,0 +1,48 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Tue, 29 Dec 2026 10:38:05 -0500
+Source: gazelle-installer
+Architecture: source
+Version: 26.12mx25
+Distribution: mx
+Urgency: medium
+Maintainer: dolphinoracle <dolphinoracle@gmail.com>
+Changed-By: Dolphin Oracle <dolphinoracle@gmail.com>
+Changes:
+ gazelle-installer (26.12mx25) mx; urgency=medium
+ .
+   * always disable udev signals for automount
+   * always restore udev signals for automount
+   * cleanup routine on exit, not just abort
+   * update translations
+Checksums-Sha1:
+ 5e5b27a8db321f1bf185f786c7baedd311765b65 1742 gazelle-installer_26.12mx25.dsc
+ 0501821a09effaa91f62401692799c4e2986e3a4 513840 gazelle-installer_26.12mx25.tar.xz
+ 49432010745bff707dd77eaab126950592ccba28 12373 gazelle-installer_26.12mx25_source.buildinfo
+Checksums-Sha256:
+ 787c8d080107e53fdc8816072e27527968ff5c5fb82da3d2a2db9c7a317a6ba4 1742 gazelle-installer_26.12mx25.dsc
+ 6fed5ff5ae683dd8b64616ce110a07517fc32828c56adc4ef1b78ae4020eeed1 513840 gazelle-installer_26.12mx25.tar.xz
+ 8a35e03d3480845b0942c322cf297b9e26accaee24bf86a117bb54d17ab498f7 12373 gazelle-installer_26.12mx25_source.buildinfo
+Files:
+ d15b07481e7124623e6339512548c40b 1742 system optional gazelle-installer_26.12mx25.dsc
+ fe9680af40ae68938e46104321160e37 513840 system optional gazelle-installer_26.12mx25.tar.xz
+ 9911951bbc9143705dc64c2d67d3d9b8 12373 system optional gazelle-installer_26.12mx25_source.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEE9i7eqjrnCpyZ2sQYm2ih6Lm2N1wFAmsz1DUACgkQm2ih6Lm2
+N1wzWxAAkUZ2aNMvrkFP/lxJu06Hn8eQGHN80agTGKqejq/1npRHHz9HvRUB7E8d
+iiVHl9+z+tJ9K2Oy0u/N4s3JZcUWaB3/kSUyAozodQXjsmAYQkC3IL2DkPXz/1b1
+ECfIWBbnlR55jZ1PParLOVTMOPETt7t+sx0FoNMO5lw86t7CyzKxhnMhG9vI1zYZ
+Qkzlf9/RLJ0XozMG1JaeiFv2TipRyd9nTJm4BRDkUx58IODQIwDC2ZX8MPRneP6X
+AuRtSr9A3Adt/TSD1yyBPRM0zXybJ0MrFC6mg+Yn0ZCr+9yWbUNMUApEK1g5jO2I
+OkoBVkXsvZ5mZf5xGTy2O8pMlbZOv4Z3scdKpifT2iwHFy2zsD4bu3nYStw/v8la
+u96EdD00FSQ/ErOcsKqy+32wRxPA/GdCm4JgHCZ7OlO+LdRNTiRIZTRuuCc4jG/R
+0Wm9F2cabE/mRbQY4Oi1FTDPd2HQphAweuEeotcVlefgbnInrlOmSxHc7ApGSvN6
+lXwk4ztx/qljVYWuxA4+56r/VSsOohCz6FwOXC7sfPUlzWGSKk3fV10LE6q9OsBl
+VGc7wo7CsMiBK68ZoEA4gIRB1LKQd7IkdtAzEPfK2sT876x5hmXsBp2tUpqCxDX+
+l9UfSbXnloAK7PBCAm5u/U4hgRougz69h6yNBNQe621D5d1DLfI=
+=hjov
+-----END PGP SIGNATURE-----
